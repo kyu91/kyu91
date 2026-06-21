@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-- 🤔 Blog : https://blog.haas.kr/
+- 🤔 Blog : https://haas.kr/
 
 
 
