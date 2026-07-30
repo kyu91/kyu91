@@ -3,10 +3,6 @@
 - 🤔 Blog : https://haas.kr/
 
 
-
-| ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=kyu91&show_icons=true&theme=radical) |[<img src="https://streak-stats.demolab.com/?user=kyu91&theme=dark" height="185" />](https://git.io/streak-stats)
-| ------ | ------ |
-
 <!--
 **SeokKyuHong/SeokKyuHong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
