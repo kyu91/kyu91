@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-- 🤔 Blog : https://haas.kr/
+- 🤔 Blog : [haas.kr](https://haas.kr/) - 서비스 기획과 AX/DX 일을 하며 만든 AI 자동화, 데이터 분석, 생산성 도구 이야기를 적습니다.
 
 
 <!--
